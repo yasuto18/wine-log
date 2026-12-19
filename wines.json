@@ -1,5 +1,18 @@
 [
   {
+    "id": "wine_1797659571344",
+    "name": "テヌーテ・デル・ネッチョ ビアンコ テッレ・シチリアーネ (Tenute del Neccio Bianco Terre Siciliane)",
+    "type": "白",
+    "grape": "イタリア・シチリア産白葡萄ブレンド（詳細品種未記載）",
+    "country": "イタリア",
+    "region": "シチリア州（IGT テッレ・シチリアーネ） / 瓶詰：トスカーナ州カゾーレ・デルザ",
+    "purchaseDate": "2026-12-19",
+    "image": "images/wine_1797659571344.jpg",
+    "winery": "Tenute del Neccio（テヌーテ・デル・ネッチョ / 瓶詰：SPAPI S.p.A.）",
+    "shop": "",
+    "notes": "アルコール度数12.5%、750ml。IGT テッレ・シチリアーネの辛口白ワイン。トスカーナ州カステッリーナ・イン・キャンティ拠点のSPAPI S.p.A.がカゾーレ・デルザの施設（ロット番号L26-042A）にて瓶詰。輸入者：株式会社ベルーナ。"
+  },
+  {
     "id": "wine_1795400773763",
     "name": "ファルケンシュタイン ヴァイスブルグンダー / プライベート・リザーヴ (Falkenstein Weissburgunder / Private Reserve)",
     "type": "白",
