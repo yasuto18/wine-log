@@ -1,5 +1,18 @@
 [
   {
+    "id": "wine_1798282437283",
+    "name": "セッテカーニ ランブルスコ グラスパロッサ ディ カステルヴェトロ アマービレ (Cantina Settecani Lambrusco Grasparossa di Castelvetro D.O.P. Amabile)",
+    "type": "赤",
+    "grape": "ランブルスコ・グラスパロッサ（ランブルスコ）",
+    "country": "イタリア",
+    "region": "エミリア・ロマーニャ州（ランブルスコ・グラスパロッサ・ディ・カステルヴェトロ D.O.P. / モデナ県カステルヴェトロ）",
+    "purchaseDate": "2026-12-26",
+    "image": "images/wine_1798282437283.jpg",
+    "winery": "Cantina Settecani（カンティーナ・セッテカーニ）",
+    "shop": "ビッグヨーサン",
+    "notes": "アルコール度数8%。イタリア・モデナ産の赤の天然微発泡ワイン（フリッツァンテ・中甘口／アマービレ）。上品な甘さと芳醇な果実の味わいが特徴で、飲み頃温度は6〜9℃。サクラアワード2025（Japan Women's Wine Awards）ダブルゴールド受賞。輸入元：株式会社ローヤルオブジャパン（定温輸入・定温保管）。"
+  },
+  {
     "id": "wine_1797659571344",
     "name": "テヌーテ・デル・ネッチョ ビアンコ テッレ・シチリアーネ (Tenute del Neccio Bianco Terre Siciliane)",
     "type": "白",
