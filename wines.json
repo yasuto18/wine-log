@@ -1,5 +1,18 @@
 [
   {
+    "id": "wine_1798686545735",
+    "name": "マンズワイン 酵母の泡 龍眼 セック (Manns Wines Kobo no Awa Ryugan Sec)",
+    "type": "白",
+    "grape": "龍眼（長野県産）",
+    "country": "日本",
+    "region": "長野県（原料産地） / 製造：山梨県甲州市勝沼町",
+    "purchaseDate": "2026-12-31",
+    "image": "images/wine_1798686545735.jpg",
+    "winery": "マンズワイン株式会社（勝沼ワイナリー）",
+    "shop": "",
+    "notes": "アルコール度数11%、720ml。長野県産龍眼種から造った白ワインを耐圧タンクでじっくり二次発酵させたシャルマ方式（Méthode Charmat）のやや辛口（SEC）スパークリングワイン。フレッシュなアロマと酵母由来のきめ細かい泡が特徴。"
+  },
+  {
     "id": "wine_1798282437283",
     "name": "セッテカーニ ランブルスコ グラスパロッサ ディ カステルヴェトロ アマービレ (Cantina Settecani Lambrusco Grasparossa di Castelvetro D.O.P. Amabile)",
     "type": "赤",
